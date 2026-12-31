@@ -69,7 +69,7 @@
 //{"name":"湖北联通源2【不能看点此切换】","type":0,"url":"./sub/alist.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
 {"name":"湖北移动源2【不能看点此切换】","type":0,"url":"./sub/hbyd.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
 {"name":"湖北移动源【不能看点此切换】","type":0,"url":"./sub/Live.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
-{"name":"catvod【不能看点此切换】","type":0,"url":"https://iptv.catvod.com/pj/catvod.com.m3u?exp=1827665785&sig=035ea799846d6233011550e47ea87e4f3bc2e058a4919553c03b5ff3400c085a","playerType":2},
+{"name":"catvod【不能看点此切换】","type":0,"url":"https://live.catvod.com/playlist.m3u?tk=4cd57ba125bd82510e323f242edea93e","playerType":2},
 //{"name":"虎牙一起看【不能看点此切换】","type":0,"url":"https://sub.ottiptv.cc/huyayqk.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
 //{"name":"斗鱼一起看【不能看点此切换】","type":0,"url":"https://sub.ottiptv.cc/douyuyqk.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
 //{"name":"B站直播【不能看点此切换】","type":0,"url":"https://sub.ottiptv.cc/bililive.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
