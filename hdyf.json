@@ -62,18 +62,18 @@
 "hosts":["fiizvfck.top=cmcc.vvvv.ee","sub.ottiptv.cc=cmcc.vvvv.ee"],
 "lives":[
 {"name":"Kimentanm【不能看点此切换】","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u","playerType":2},
-//{"name":"华世界【不能看点此切换】","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u","playerType":2},
-{"name":"Supprise【不能看点此切换】","type":0,"url":"https://ghproxy.net/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt","playerType":2},
-{"name":"综合直播【不能看点此切换】","type":0,"url":"http://193.123.86.190:14888/TV/iptv.php","ua":"bingcha/1.1 (mianfeifenxiang)","playerType":2},
-{"name":"湖北联通源【不能看点此切换】","type":0,"url":"./sub/hblt.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
-//{"name":"湖北联通源2【不能看点此切换】","type":0,"url":"./sub/alist.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
-{"name":"湖北移动源2【不能看点此切换】","type":0,"url":"./sub/hbyd.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
-{"name":"湖北移动源【不能看点此切换】","type":0,"url":"./sub/Live.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
-{"name":"catvod【不能看点此切换】","type":0,"url":"https://live.catvod.com/playlist.m3u?tk=4cd57ba125bd82510e323f242edea93e","playerType":2},
-//{"name":"虎牙一起看【不能看点此切换】","type":0,"url":"https://sub.ottiptv.cc/huyayqk.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
-//{"name":"斗鱼一起看【不能看点此切换】","type":0,"url":"https://sub.ottiptv.cc/douyuyqk.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
-//{"name":"B站直播【不能看点此切换】","type":0,"url":"https://sub.ottiptv.cc/bililive.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
-//{"name":"YY轮播【不能看点此切换】","type":0,"url":"https://sub.ottiptv.cc/yylunbo.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
-{"name":"mursor【不能看点此切换】","type":0,"url":"https://mursor.ottiptv.cc/iptv.m3u?userid=1659882510&sign=26481db6abd522b16c0ca7e5cc5c685a7c5808da1530cb88908963baa440d433ad50162e9dc228b764b0610c57603aa03c342cc25e78d8be3ac7980aa67b0ad342ea8e2350838b&auth_token=788c35b65a4a362988881089b907716c","playerType":1,"timeout":10,"ua":"qqlive"}
+//{"name":"华世界","type":0,"url":"https://ghproxy.net/https://raw.githubusercontent.com/jinzhe333/huashijie-share/main/huashijie.m3u","playerType":2},
+{"name":"Supprise","type":0,"url":"https://ghproxy.net/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt","playerType":2},
+{"name":"综合直播","type":0,"url":"http://193.123.86.190:14888/TV/iptv.php","ua":"bingcha/1.1 (mianfeifenxiang)","playerType":2},
+{"name":"湖北联通源","type":0,"url":"./sub/hblt.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
+//{"name":"湖北联通源2","type":0,"url":"./sub/alist.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
+{"name":"湖北移动源2","type":0,"url":"./sub/hbyd.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
+{"name":"湖北移动源","type":0,"url":"./sub/Live.txt","playerType":1,"epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"},
+{"name":"catvod","type":0,"url":"https://live.catvod.com/playlist.m3u?tk=4cd57ba125bd82510e323f242edea93e","playerType":2},
+//{"name":"虎牙一起看","type":0,"url":"https://sub.ottiptv.cc/huyayqk.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
+//{"name":"斗鱼一起看","type":0,"url":"https://sub.ottiptv.cc/douyuyqk.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
+//{"name":"B站直播","type":0,"url":"https://sub.ottiptv.cc/bililive.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
+//{"name":"YY轮播","type":0,"url":"https://sub.ottiptv.cc/yylunbo.m3u","playerType":1,"timeout":10,"ua":"okHttp/Mod-1.5.0.0"},
+{"name":"mursor","type":0,"url":"https://mursor.ottiptv.cc/iptv.m3u?userid=1659882510&sign=26481db6abd522b16c0ca7e5cc5c685a7c5808da1530cb88908963baa440d433ad50162e9dc228b764b0610c57603aa03c342cc25e78d8be3ac7980aa67b0ad342ea8e2350838b&auth_token=788c35b65a4a362988881089b907716c","playerType":1,"timeout":10,"ua":"qqlive"}
 ]
 }
